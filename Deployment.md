@@ -120,3 +120,11 @@ PGUSER=bi
 
 > [!NOTE] 
 > For correct communication of `TH1` with `Metabase` an `API KEY` needs to be generated as an admin in `Metabase`. This variable needs to be provided in `th1.env` as `MB_API_GENERAL_KEY`. Furthermore, the env variable `MB_API_KEY` needs to be set in both `th1.env` and `metabase.env`. `MB_API_KEY` needs to be equal in both env files but the value itself can be freely chosen.
+
+### Run it
+
+When everything is in place the whole stack can be started using the following command:
+
+```sh
+docker compose up -d
+```
