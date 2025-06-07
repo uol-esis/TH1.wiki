@@ -1,3 +1,6 @@
+> [!WARNING]
+> This guide is currently outdated and will be updated soon.
+
 The deployment is done using Docker. The easiest way is to use the latest docker image provided in the container registry here on github. The following `docker-compose.yml` file can be used to deploy the whole stack with the TH1 backend, a dedicated database and metabase for visualization.
 
 ```yaml
