@@ -24,7 +24,7 @@ Configuration is managed using **Spring Profiles** (`SPRING_PROFILES_ACTIVE`), w
 
 | Profile      | Purpose                                                       |
 |-------------|---------------------------------------------------------------|
-| **dev**      | Loads specific database and S3 settings from `application-dev.properties`. |
+| **dev**      | Loads specific database from `application-dev.properties`. |
 | **noSecurity** | Overrides standard security settings, disabling OAuth2 validation.       |
 
 ### Example `application-dev.properties`
