@@ -39,7 +39,7 @@ TH1 provides a consistent and automated way to:
     - **Pivot-Matrix Converter** (block separation, carry-forward, column removal).
 - Passes transformed data to the Table Structure Logic.
 
-### 3. Automated Table Structure generation 
+### 3. Automated Table Structure Creation
 
 - Analyzes the transformed data.
 - Automatically generates the **internal table structure**, including:
@@ -48,7 +48,7 @@ TH1 provides a consistent and automated way to:
 - Provides this structure as the foundation for database table creation.
 - Sends this structure back to the Converter Layer when required.
 
-### 4. Database Table Creation Logic
+### 4. Database Table Creation
 
 - Creates database tables based on the generated table structure and transformed data.
 - Ensures all columns, data types, and logical blocks are correctly represented in the database.
