@@ -2,7 +2,7 @@
 It is designed to unify heterogeneous data sources such as Excel and CSV files, standardize their structures, and
 automatically prepare them for database storage and analysis.
 
-### Purpose
+## Purpose
 
 TH1 provides a consistent and automated way to:
 
@@ -11,7 +11,7 @@ TH1 provides a consistent and automated way to:
 - Streamline research and administrative data pipelines
 - Generate reports on data quality and structure integrity
 
-### Core Features
+## Core Features
 
 - **File Processing:** Import Excel and CSV files and convert them into normalized `String[][]` arrays for internal
   processing.
