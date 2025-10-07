@@ -41,15 +41,6 @@ spring.datasource.url=jdbc:postgresql://localhost:5432/example
 spring.datasource.driver-class-name=org.postgresql.Driver
 ```
 
-### Activating Single and Multiple Profiles
-
-You can activate one or more profiles by passing a comma-separated list of profile names to the `spring.profiles.active` argument. Run the application with the desired profile activated:
-
-```bash
-# Runs the app using the configuration in application-dev.properties
-java -jar target/TH1-1.0-SNAPSHOT.jar --spring.profiles.active=dev,nosecurity
-```
-
 ### "No Security" Mode
 
 For demonstration purposes, security can be disabled using the `noSecurity` profile. **This must never be used in
@@ -57,4 +48,13 @@ production.**
 
 ```yaml
 SPRING_PROFILES_ACTIVE: noSecurity
+```
+
+### Activating Single and Multiple Profiles
+
+You can activate one or more profiles by passing a comma-separated list of profile names to the `spring.profiles.active` argument. Run the application with the desired profile activated:
+
+```bash
+# Runs the app using the configuration in application-dev.properties
+java -jar target/TH1-1.0-SNAPSHOT.jar --spring.profiles.active=dev,nosecurity
 ```
