@@ -9,7 +9,7 @@ The API uses **OAuth** for authorization.
 | **OAuth AuthorizationUrl** | `https://pg-doener-dev.virt.uni-oldenburg.de:8085/realms/th1/protocol/openid-connect/auth`  |
 | **TokenUrl** | `https://pg-doener-dev.virt.uni-oldenburg.de:8085/realms/th1/protocol/openid-connect/token` |
 
-## Endpoints (Default)
+## Endpoints
 
 The API provides endpoints primarily focused on `table-structures` and `converter` functions.
 
