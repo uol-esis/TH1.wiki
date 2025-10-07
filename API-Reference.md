@@ -1,6 +1,6 @@
 The API provides a comprehensive set of endpoints for managing and transforming tabular data structures, including conversion, structure generation, and data manipulation operations.
 
-## 1. Access
+## Access
 
 The API uses **OAuth** for authorization.
 
@@ -11,7 +11,7 @@ The API uses **OAuth** for authorization.
 
 ---
 
-## 2. Endpoints (Default)
+## Endpoints (Default)
 
 The API provides endpoints primarily focused on `table-structures` and `converter` functions.
 
@@ -37,7 +37,7 @@ The API provides endpoints primarily focused on `table-structures` and `converte
 
 ---
 
-## 3. Key Data Models (Converters & Reports)
+## Key Data Models (Converters & Reports)
 
 The API heavily relies on **Converter Structures** (`Structure`) to define transformations and **Reports** to highlight potential issues. The `converterType` is a key discriminator field in all structures[cite: 680, 708, 726, 752, 773, 783, 791, 820, 826, 833, 841].
 
