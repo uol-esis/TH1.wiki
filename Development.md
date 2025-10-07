@@ -39,13 +39,6 @@ spring.datasource.username=example
 spring.datasource.password=example
 spring.datasource.url=jdbc:postgresql://localhost:5432/example
 spring.datasource.driver-class-name=org.postgresql.Driver
-# Local Storage (for S3/MinIO services)
-snapshot.dir=./shared-snapshots
-th1.s3.url=http://localhost:3900
-th1.s3.bucket.name=test-bucket
-th1.s3.access-key=GK4bb1c02bd03c4ab602322132
-th1.s3.secret-key=8297fdf929872e72809d7faf0a8745d07de50d28e5b60c461ad5d82405b85e0d
-th1.s3.region=test
 ```
 
 ### Activating Single and Multiple Profiles
