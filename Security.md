@@ -20,8 +20,8 @@ service using these environment variables:
 | Variable | Description |
 | :--- | :--- |
 | **`SPRING_SECURITY_OAUTH2_RESOURCESERVER_JWT_ISSUER_URI`** | The URI of the external Keycloak realm (e.g., `https://idp.mycorp.com/realms/th1`). |
-| **`TH1_SECURITY_AUTHORIZATIONURL`** | The URI of the registered in Keycloak for the TH1 API. |
-| **`TH1_SECURITY_TOKENURL`** | The URI of the Token Url|
+| **`TH1_SECURITY_AUTHORIZATIONURL`** | The Authorization Endpoint. Defines where the client application redirects the user to begin the OAuth flow. |
+| **`TH1_SECURITY_TOKENURL`** | The Token Endpoint. Defines where the client application sends the authorization code to receive an access token.|
 
 1. Inside the selected realm, create a new OpenID Connect (OIDC) Client
     - Choose an appropriate `Client ID`
