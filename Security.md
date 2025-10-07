@@ -1,7 +1,7 @@
 > [!WARNING]
 > We are no IT-Security experts and the setup may include oversights. Please inform us if you think something is not right about the configuration.
 
-## 6.1 Overview
+## Overview
 
 The api is secured using `OAuth2`. The development stack includes a keycloak instance with an example realm as a reference of how to setup the IDP. 
 
@@ -12,7 +12,7 @@ On this page, we will summarize the most important configurations in order to ge
 > [!NOTE] 
 > In this tutorial keycloak 26 is used. In other versions, settings may be called differently or set at a different time and/or place.
 
-## 6.2 Example Keycloak Setup
+## Example Keycloak Setup
 
 For production, Keycloak should be deployed separately. The TH1 backend is then configured to point to this external
 service using these environment variables:
