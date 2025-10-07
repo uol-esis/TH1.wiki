@@ -39,7 +39,7 @@ TH1 provides a consistent and automated way to:
     - **Pivot-Matrix Converter** (block separation, carry-forward, column removal).
 - Passes transformed data to the Table Structure Logic.
 
-### 3. Table Structure Logic
+### 3. Automated Table Structure generation 
 
 - Analyzes the transformed data.
 - Automatically generates the **internal table structure**, including:
