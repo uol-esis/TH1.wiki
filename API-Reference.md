@@ -9,8 +9,6 @@ The API uses **OAuth** for authorization.
 | **OAuth AuthorizationUrl** | `https://pg-doener-dev.virt.uni-oldenburg.de:8085/realms/th1/protocol/openid-connect/auth`  |
 | **TokenUrl** | `https://pg-doener-dev.virt.uni-oldenburg.de:8085/realms/th1/protocol/openid-connect/token` |
 
----
-
 ## Endpoints (Default)
 
 The API provides endpoints primarily focused on `table-structures` and `converter` functions.
@@ -35,13 +33,11 @@ The API provides endpoints primarily focused on `table-structures` and `converte
 | `/converter/file` | **POST** | Convert a table and return the result as a file (`application/octet-stream`).  | `file` (Form), `tableStructure` (Form), `page` (Query) |
 | `/converter/preview` | **POST** | Convert a table and return a **preview** of the result (list of strings). | `file` (Form), `tableStructure` (Form), `limit` (Query), `page` (Query)  |
 
----
-
-## Key Data Models (Converters & Reports)
+## Converters & Reports
 
 The API heavily relies on **Converter Structures** (`Structure`) to define transformations and **Reports** to highlight potential issues. The `converterType` is a key discriminator field in all structures[cite: 680, 708, 726, 752, 773, 783, 791, 820, 826, 833, 841].
 
-### Converter Structures (`ConverterType` values)
+### Converter Structures
 
 These structures are used within a **`TableStructure`** to apply data transformations:
 
@@ -57,7 +53,7 @@ These structures are used within a **`TableStructure`** to apply data transforma
 * **`SPLIT_CELL`**: (Implied, mentioned in `ConverterType` enum) Splits cell content.
 * **`TRANSPOSE_MATRIX`**: Transposes the given matrix.
 
-### Report Structures (`ReportType` values)
+### Report Structures
 
 These reports identify potential data issues in the table:
 
