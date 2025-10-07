@@ -1,10 +1,10 @@
-**TH1** is a modular backend engine for **data processing, transformation, and table structure management**.  
+**TH1nk** is a modular backend engine for **data processing, transformation, and table structure management**.  
 It is designed to unify heterogeneous data sources such as Excel and CSV files, standardize their structures, and
 automatically prepare them for database storage and analysis.
 
 ## Purpose
 
-TH1 provides a consistent and automated way to:
+TH1nk provides a consistent and automated way to:
 
 - Convert, validate, and normalize tabular data from various sources
 - Automatically infer and manage database table structures
