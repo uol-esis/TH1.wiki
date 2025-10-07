@@ -1,6 +1,6 @@
 The API provides a comprehensive set of endpoints for managing and transforming tabular data structures, including conversion, structure generation, and data manipulation operations.
 
-## 2.1 Endpoints
+## Endpoints
 
 The API provides endpoints primarily focused on `table-structures` and `converter` functions.
 
@@ -24,7 +24,7 @@ The API provides endpoints primarily focused on `table-structures` and `converte
 | `/converter/file` | **POST** | Convert a table and return the result as a file (`application/octet-stream`).  | `file` (Form), `tableStructure` (Form), `page` (Query) |
 | `/converter/preview` | **POST** | Convert a table and return a **preview** of the result (list of strings). | `file` (Form), `tableStructure` (Form), `limit` (Query), `page` (Query)  |
 
-## 2.3 Converters & Reports
+## Converters & Reports
 
 The API heavily relies on **Converter Structures** (`Structure`) to define transformations and **Reports** to highlight potential issues. The `converterType` is a key discriminator field in all structures[cite: 680, 708, 726, 752, 773, 783, 791, 820, 826, 833, 841].
 
