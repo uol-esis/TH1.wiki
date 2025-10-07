@@ -1,5 +1,3 @@
-# 01_Architecture
-
 **TH1** is a modular backend engine for **data processing, transformation, and table structure management**.  
 It is designed to unify heterogeneous data sources such as Excel and CSV files, standardize their structures, and
 automatically prepare them for database storage and analysis.
