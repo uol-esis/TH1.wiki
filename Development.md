@@ -1,6 +1,6 @@
 The project is built using **Java 21** and **Maven**, following a **Contract-First** API design.
 
-## 3.1 Build and Run
+## Build and Run
 
 1. **Prerequisites:** Ensure **JDK 21**, **Maven** and **Docker** are installed.
 2. **Generate Code:** If the OpenAPI specification has changed, regenerate the server code using the Maven OpenAPI
@@ -18,7 +18,7 @@ The project is built using **Java 21** and **Maven**, following a **Contract-Fir
    java -jar target/TH1-1.0-SNAPSHOT.jar
    ```
 
-## 3.2 Spring Profiles and Configuration
+## Spring Profiles and Configuration
 
 Configuration is managed using **Spring Profiles** (`SPRING_PROFILES_ACTIVE`), which allows for environment-specific settings. You must create a file named `application-<profile-name>.properties` for each environment.
 
