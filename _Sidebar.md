@@ -1,5 +1,5 @@
 * [API-Reference](https://github.com/uol-esis/TH1/wiki/API-Reference)
-* [Deployment](https://github.com/uol-esis/TH1/wiki/Deployment)
 * [Development](https://github.com/uol-esis/TH1/wiki/Development)
+* [Deployment](https://github.com/uol-esis/TH1/wiki/Deployment)
 * [Reverse-Proxy-Setup](https://github.com/uol-esis/TH1/wiki/Reverse-Proxy-Setup-(Nginx))
 * [Security](https://github.com/uol-esis/TH1/wiki/Security)
