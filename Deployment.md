@@ -32,7 +32,9 @@ docker compose -f docker/docker-compose.yaml up -d && docker compose -f docker/d
 
 ### Stop the stack
 To stop and remove the containers:
+```bash
 docker compose -f docker/docker-compose.yaml down
+```
 
 ### Rebuilding the app image
 
