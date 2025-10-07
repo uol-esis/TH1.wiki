@@ -1,4 +1,4 @@
-The project is built using **Java 21** and **Maven**, following a **Contract-First** API design.
+The project is built using **Java 21** and **Maven**.
 
 ## Build and Run
 
