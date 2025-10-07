@@ -29,8 +29,7 @@ Configuration is managed using **Spring Profiles** (`SPRING_PROFILES_ACTIVE`), w
 
 ### Example `application-dev.properties`
 
-This configuration is typically used for local development, assuming a local PostgreSQL instance and a local S3/MinIO
-service are running.
+This configuration is typically used for local development, assuming a local PostgreSQL instance is running.
 
 ```properties
 # application-dev.properties (Development Profile Configuration)
