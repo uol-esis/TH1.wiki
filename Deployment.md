@@ -5,7 +5,6 @@ Before starting, ensure the following requirements are met:
 * Cloned TH1 repository
 * Docker installed (tested with v27.5.1)
 * Docker Compose installed (tested with v2.32.4)
-* Free ports available: 8080, 5432, and 8085
 
 ## Overview
 The docker/docker-compose.yaml file includes all necessary settings to spin up the entire stack for local development or testing.
