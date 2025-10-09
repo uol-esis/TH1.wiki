@@ -54,9 +54,7 @@ docker compose -f docker/docker-compose.yaml up -d db && docker compose -f docke
 
 Note the **db** after the `-d` flag selecting only the db service.
 
-### Tips and tricks
-
-Here are some tips and tricks you can keep in mind when developing or deploying the application.
+### Note on Security
 
 - The default db config is to expose the port to localhost. This is useful during testing. However, when deployed, you might want to remove the port publishing from the db config in the `docker-compose.yaml` file so only services in the same docker network can access the database. This will increase the security.
 
